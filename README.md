@@ -1,6 +1,6 @@
 # Phishing Email Analysis
 
-Analysis of three real phishing emails from the [phishing_pot](https://github.com/rf-peixoto/phishing_pot) dataset, performed as a SOC L1 analyst would: header and authentication analysis, content and attachment analysis, infrastructure pivoting, IOCs, MITRE ATT&CK mapping and recommended actions.
+Analysis of three real phishing emails from the [phishing_pot](https://github.com/rf-peixoto/phishing_pot) dataset. Header and authentication analysis, content and attachment analysis, infrastructure pivoting, IOCs, MITRE ATT&CK mapping and recommended actions.
 
 Each case covers a different phishing vector:
 
